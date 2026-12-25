@@ -67,6 +67,15 @@ python3 -m dataops_agent.cli triage --incident INC-101 --approve
 python3 -m unittest discover -s tests -v
 ```
 
+## Design RFC & Security Verification
+
+- **Safety RFC:** [`docs/RFC-001-agent-safety-boundary.md`](docs/RFC-001-agent-safety-boundary.md) — threat model, least-privilege capability matrix, indirect prompt-injection mitigations, evaluator retry bounds, and phased rollout SLOs.
+- **Adversarial & Boundary Tests:** [`tests/test_security_boundaries.py`](tests/test_security_boundaries.py) — verifies:
+  - Directory traversal (`../../README.md`) is blocked in `lint_sql_query`.
+  - Indirect prompt-injection text inside pipeline error logs cannot bypass `BLOCKED_PENDING_APPROVAL`.
+  - Explicit human denial marks proposals `DENIED` and records the decision in the JSONL audit log.
+  - Evaluator redaction guard rejects `API_KEY=`, `PASSWORD=`, `Bearer`, and token-shaped leaks.
+
 ## Sample Incidents Included
 
 | Incident | Severity | Scenario |
