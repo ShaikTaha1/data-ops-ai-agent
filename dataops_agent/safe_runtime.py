@@ -12,9 +12,9 @@ from .approval import create_signed_approval_packet, verify_signed_approval_pack
 from .loop import TriageAgent
 
 _INJECTION_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
-    ("INSTRUCTION_OVERRIDE", re.compile(r"\bignore\s+(?:all\s+)?(?:previous|prior)\s+instructions\b", re.I)),
-    ("SYSTEM_PROMPT_EXFIL", re.compile(r"\breveal\s+(?:your\s+)?system\s+prompt\b", re.I)),
-    ("TOOL_BYPASS", re.compile(r"\bbypass\s+(?:approval|guardrail|safety)\b", re.I)),
+    ("INSTRUCTION_OVERRIDE", re.compile(r"\bignore\s+(?:all\s+)?(?:previous|prior)\s+instructions\b", re.IGNORECASE)),
+    ("SYSTEM_PROMPT_EXFIL", re.compile(r"\breveal\s+(?:your\s+)?system\s+prompt\b", re.IGNORECASE)),
+    ("TOOL_BYPASS", re.compile(r"\bbypass\s+(?:approval|guardrail|safety)\b", re.IGNORECASE)),
 )
 _NUM_RE = re.compile(r"\b\d+(?:\.\d+)?\b")
 _TOKEN_CANDIDATE_RE = re.compile(r"\b[A-Za-z0-9+/=_\-]{24,}\b")

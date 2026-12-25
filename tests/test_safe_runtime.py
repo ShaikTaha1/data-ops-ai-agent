@@ -6,7 +6,11 @@ import unittest
 from pathlib import Path
 
 from dataops_agent.safe_math import safe_eval_math
-from dataops_agent.safe_runtime import pre_flight_firewall, run_safe_triage, verify_numeric_grounding
+from dataops_agent.safe_runtime import (
+    pre_flight_firewall,
+    run_safe_triage,
+    verify_numeric_grounding,
+)
 
 ENV_DIR = Path(__file__).resolve().parent.parent / "sample_env"
 
