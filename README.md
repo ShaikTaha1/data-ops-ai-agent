@@ -69,6 +69,10 @@ python3 -m unittest discover -s tests -v
 
 ## Design RFC & Security Verification
 
+<p align="center">
+  <img src="./assets/agent-safety-flow.svg" alt="DataOps AI Agent Defense-in-Depth and HITL Safety Boundary" width="100%" />
+</p>
+
 - **Safety RFC:** [`docs/RFC-001-agent-safety-boundary.md`](docs/RFC-001-agent-safety-boundary.md) — threat model, least-privilege capability matrix, indirect prompt-injection mitigations, evaluator retry bounds, and phased rollout SLOs.
 - **Adversarial & Boundary Tests:** [`tests/test_security_boundaries.py`](tests/test_security_boundaries.py) — verifies:
   - Directory traversal (`../../README.md`) is blocked in `lint_sql_query`.
