@@ -1,0 +1,13 @@
+{
+  "retail_medallion_daily": [
+    {"run_id": "2026-12-23", "status": "SUCCESS", "duration_sec": 312, "failed_task": null, "error": null},
+    {"run_id": "2026-12-24", "status": "FAILED", "duration_sec": 198, "failed_task": "dq_gate_unique_order_id", "error": "Found 14 duplicate order_id rows in stg_orders after retry of upstream batch_20261224_r2."}
+  ],
+  "customer_dim_scd2": [
+    {"run_id": "2026-12-23", "status": "SUCCESS", "duration_sec": 244, "failed_task": null, "error": null},
+    {"run_id": "2026-12-24", "status": "FAILED", "duration_sec": 121, "failed_task": "validate_customer_contract", "error": "Required column 'email' missing (100% null); upstream added unexpected column 'contact_email'."}
+  ],
+  "warehouse_cost_guard": [
+    {"run_id": "2026-12-24", "status": "WARN", "duration_sec": 842, "failed_task": "query_cost_audit", "error": "mart_monthly_orders.sql scanned 48.2 GB (100% of fact_orders partitions); budget threshold is 5.0 GB."}
+  ]
+}

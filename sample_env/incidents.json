@@ -1,0 +1,32 @@
+[
+  {
+    "incident_id": "INC-101",
+    "severity": "HIGH",
+    "dag_id": "retail_medallion_daily",
+    "target_asset": "mart_daily_revenue",
+    "summary": "Daily revenue mart freshness SLA breached by 47 minutes after duplicate order keys failed uniqueness gate.",
+    "detected_at": "2026-12-24T07:17:00Z",
+    "sql_file": "stg_orders_dedup.sql",
+    "keywords": ["duplicate", "replay", "uniqueness", "revenue"]
+  },
+  {
+    "incident_id": "INC-102",
+    "severity": "CRITICAL",
+    "dag_id": "customer_dim_scd2",
+    "target_asset": "dim_customer",
+    "summary": "Customer dimension row count dropped 62% after upstream CRM extract stopped populating email column.",
+    "detected_at": "2026-12-24T09:42:00Z",
+    "sql_file": null,
+    "keywords": ["schema", "drift", "email", "row count"]
+  },
+  {
+    "incident_id": "INC-103",
+    "severity": "MEDIUM",
+    "dag_id": "warehouse_cost_guard",
+    "target_asset": "mart_monthly_orders",
+    "summary": "Snowflake/warehouse query credit spike triggered by full-table scan query on fact_orders.",
+    "detected_at": "2026-12-24T12:05:00Z",
+    "sql_file": "mart_monthly_orders.sql",
+    "keywords": ["scan", "partition", "cost", "select *"]
+  }
+]

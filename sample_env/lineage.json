@@ -1,0 +1,10 @@
+{
+  "raw_orders": ["stg_orders"],
+  "stg_orders": ["fact_orders"],
+  "fact_orders": ["mart_daily_revenue", "mart_monthly_orders"],
+  "raw_crm_customers": ["stg_customers"],
+  "stg_customers": ["dim_customer"],
+  "dim_customer": ["mart_daily_revenue", "bi_exec_dashboard"],
+  "mart_daily_revenue": ["bi_exec_dashboard"],
+  "mart_monthly_orders": ["finance_forecast_export"]
+}

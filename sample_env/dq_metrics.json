@@ -1,0 +1,24 @@
+{
+  "mart_daily_revenue": {
+    "freshness_lag_minutes": 47,
+    "sla_minutes": 30,
+    "duplicate_order_ids": 14,
+    "row_count_today": 18240,
+    "row_count_7d_avg": 18190
+  },
+  "dim_customer": {
+    "freshness_lag_minutes": 18,
+    "sla_minutes": 60,
+    "null_email_pct": 100.0,
+    "row_count_today": 4120,
+    "row_count_7d_avg": 10840,
+    "schema_drift_added_columns": ["contact_email"]
+  },
+  "mart_monthly_orders": {
+    "freshness_lag_minutes": 12,
+    "sla_minutes": 60,
+    "bytes_scanned_gb": 48.2,
+    "budget_gb": 5.0,
+    "partitions_pruned_pct": 0.0
+  }
+}
