@@ -106,6 +106,11 @@ data-ops-ai-agent/
 └── pyproject.toml
 ```
 
+## Production Deployment & Governance
+
+- **Container:** [`Dockerfile`](Dockerfile) — slim Python 3.12 image running as a non-root user.
+- **Governance:** [`SECURITY.md`](SECURITY.md) · [`CONTRIBUTING.md`](CONTRIBUTING.md)
+
 ## Author
 
 **Taha Shaik** — Data Engineer & AI Agents Builder  
